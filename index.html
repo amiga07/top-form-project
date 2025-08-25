@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="main">
+        <div class="sidebar">
+            <img class='main-image' src="prospect.jpg" alt="A photo of the main avenue
+            of the city of Vladikavkaz, Russia">
+            <div class="background">
+                <img class="logo" src="odin-lined.png" alt="The  Odin Project logo">
+                <p class="logo-text">ODIN</p>
+            </div>
+
+        </div>
+        <div class="page">
+            <h2 class="warning">
+                This is not a real online service! You know you need something like this 
+                in your life to help you realize your deepest dreams.
+                Sign up now to get started.
+            </h2>
+            <h2 class="smth">
+                You <em>know</em> you want to.
+            </h2>
+            <form action="" method="post">
+                <div class="main-section">
+                    <h1>Let's do it</h1>
+                    <div class="first-row">
+                        <div class="content">
+                            <label for="first-name">FIRST NAME*</label>
+                            <input required type="text" id="first-name" name="first-name" placeholder="Thor">
+                        </div>
+                        <div class="content">
+                            <label for="last-name">LAST NAME*</label>
+                            <input trequired ype="text" id="last-name" name="last-name" placeholder="Abramovic">
+                                                </div>
+                        </div>
+                    <div class="second-row">
+                        <div class="content">
+                            <label for="email">EMAIL*</label>
+                            <input required type="email" id="email" name="email" placeholder="example@gmail.com">
+                        </div>
+                        <div class="content">
+                            <label for="phone-number">PHONE NUMBER*</label>
+                            <input required type="tel" id="phone-number" name="phone-number" placeholder="+7-xxx-xxx-xxxx">
+                        </div>
+                    </div>
+                    <div class="third-row">
+                        <div class="content">
+                            <label for="password">PASSWORD*</label>
+                            <input type="password" id="password" name="password" required>
+                        </div>
+                        <div class="content">
+                            <label for="password-confirm">CONFIRM PASSWORD*</label>
+                            <input type="password" id="password-confirm" name="password-confirm" required>
+                        </div>
+                    </div>
+                </div>
+                <div class="button">
+                    <button type="submit">Create Account</button>
+                </div>
+                <div class="log-in">
+                    <p>Already have an account? <a href="">Log in</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
