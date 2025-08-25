@@ -1,14 +1,17 @@
 @font-face {
     font-family: 'Journal';
-    src: url(/fonts/Journal.woff);
+    src: url('fonts/Journal.woff2') format('woff2'),
+        url('fonts/Journal.woff') format('woff');
     font-weight: normal;
     font-style: normal;
     font-display: swap;
 }
+
+
 @font-face {
     font-family: 'Afta serif';
-    src: url('Aftaserif-Italic.woff2') format('woff2'),
-        url('Aftaserif-Italic.woff') format('woff');
+    src: url('fonts/Aftaserif-Italic.woff2') format('woff2'),
+        url('fonts/Aftaserif-Italic.woff') format('woff');
     font-weight: normal;
     font-style: italic;
     font-display: swap;
